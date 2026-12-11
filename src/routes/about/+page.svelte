@@ -132,6 +132,14 @@
 					I can. Last year, my husband and I traveled to Peru and I promise you, Machu Picchu
 					is every bit worth the hype and then some!
 				</p>
+				<img
+					class="peru-photo"
+					src={`${base}/images/machu-picchu.jpg`}
+					alt="Stone terraces at Machu Picchu beneath mountains and a cloudy sky."
+					width="1024"
+					height="768"
+					loading="lazy"
+				/>
 				<h2>A note of thanks :')</h2>
 				<p>
 					This website was made possible thanks to a bunch of people and wonderful resources on the
@@ -268,6 +276,13 @@
 					<section class="awards">
 						<h2 class="res-h">Awards</h2>
 						<ul>
+							<li>
+								<strong>Best AI-driven News Product</strong><br />
+								World Association of News Publishers — April 2026
+								<ul>
+									<li>First place for use of AI to assist with large-scale computing for SIR data-related reporting.</li>
+								</ul>
+							</li>
 							<li>
 								<strong>East Tennessee Society of Professional Journalists</strong>
 								<ul>
@@ -467,15 +482,24 @@
 
 	.about-grid {
 		display: grid;
-		grid-template-columns: 1.2fr 0.8fr;
+		grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
 		gap: clamp(16px, 4vw, 28px);
 	}
 	.about-copy {
+		min-width: 0;
 		font-size: 20px;
 		font-weight: 500;
 	}
 	.about-copy p {
 		margin: 0 0 18px;
+	}
+	.peru-photo {
+		display: block;
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+		margin: 0 0 24px;
+		filter: brightness(0.78) contrast(0.96) sepia(0.16) saturate(1.22);
 	}
 
 	.about-side {
