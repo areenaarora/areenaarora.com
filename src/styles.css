@@ -47,3 +47,13 @@ a {
 .reveal .frozen-link {
 	cursor: default;
 }
+
+/* A fresh palette color on entry; the existing focus outline stays intact.
+   These intentionally override route-scoped link colors throughout the site. */
+a[data-link-hover]:is(:hover, :focus-visible) {
+	color: var(--link-hover-color) !important;
+	text-decoration-color: var(--link-hover-color) !important;
+}
+a[data-link-hover]:is(:hover, :focus-visible) :where(*) {
+	color: inherit !important;
+}
