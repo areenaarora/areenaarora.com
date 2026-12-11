@@ -148,8 +148,8 @@
 				<ul>
 					<li>
 						My husband <a href="https://sreetamdas.com/" target="_blank" class="blue_links"
-							>Sreetam Das'</a
-						> consistent badgering me to actually make the website.
+							>Sreetam Das</a
+						> for pushing me to experiment!
 					</li>
 					<li>I vibe coded a lot of it, so thanks to the good folks at OpenAI.</li>
 					<li>Adobe Illustrator, where I sketched out the minimal design bits.</li>
