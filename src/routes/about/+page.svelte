@@ -19,6 +19,11 @@
 	// Selected projects (resume)
 	const projects = [
 		{
+			title: 'Voyager I — A five-decade journey to get one light-day away',
+			url: 'https://www.thehindu.com/infographics/2026-11-05/nasa-voyager-i-49-years-in-space/index.html',
+			dek: 'Visual journey through Voyager’s mission, with an interactive 3D trajectory built from NASA/JPL data.'
+		},
+		{
 			title: 'Heat stress in Chennai',
 			url: 'https://www.thehindu.com/infographics/2025-07-12/heat-stress-in-chennai/index.html',
 			dek: 'Interactive on how heat & humidity affect people differently.'
@@ -27,11 +32,6 @@
 			title: 'Private fundraising makes public schools unequal',
 			url: 'https://www.knoxnews.com/story/news/education/2024/04/23/knox-county-schools-foundations-boost-some-but-others-are-left-out/73417988007/',
 			dek: 'Used nonprofit data to quantify gaps.'
-		},
-		{
-			title: 'Police chief searches: digging past the claim',
-			url: 'https://www.knoxnews.com/story/news/local/2022/11/16/knoxville-police-chief-data-blows-up-claim-about-secret-searches/69614670007/',
-			dek: 'Built a database disproving an official statement.'
 		}
 	];
 
@@ -126,15 +126,10 @@
 					as a publisher and as an editor at a media start-up.
 				</p>
 				<p>
-					For visualization, I’m trained in making interactives with Python libraires such as Altair
-					and Plotly and D3. I enjoy mapping with QGIS, Mapbox and Google Earth Pro. For quick
-					turnarounds, I also rely on free resources such as Datawrapper and Flourish.
-				</p>
-				<p>
 					I once wrote a <a href="https://areena.substack.com/" target="_blank" class="blue_links">
 						newsletter about life in NYC and grad school.</a
 					> Outside of all things news, I'm a house-plant enthusiast and love to travel — as often as
-					I can. Earlier this year, my husband and I traveled to Peru and I promise you, Machu Picchu
+					I can. Last year, my husband and I traveled to Peru and I promise you, Machu Picchu
 					is every bit worth the hype and then some!
 				</p>
 				<h2>A note of thanks :')</h2>
@@ -169,11 +164,6 @@
 						<a href="https://lisacharlottemuth.com" target="_blank" class="blue_links">
 							Lisa Charlotte Muth.</a
 						>
-					</li>
-					<li>
-						<a href="https://win98icons.alexmeub.com/" target="_blank" class="blue_links"
-							>Win98icons</a
-						> for the icons on the fun page.
 					</li>
 				</ul>
 			</div>
@@ -227,7 +217,7 @@
 
 					<article class="job">
 						<h3 class="role">Editorial Coder</h3>
-						<div class="meta">The Hindu — Chennai</div>
+						<div class="meta employer">The Hindu — Chennai</div>
 						<div class="meta">May 2025 – present</div>
 						<ul>
 							<li>Turn data stories into interactives for a digital audience.</li>
@@ -237,7 +227,7 @@
 
 					<article class="job">
 						<h3 class="role">Data & Investigative Reporter</h3>
-						<div class="meta">Knox News — Knoxville</div>
+						<div class="meta employer">Knox News — Knoxville</div>
 						<div class="meta">Sept 2022 – Feb 2025</div>
 						<ul>
 							<li>Watchdog public education beat; ~100k+ monthly page views.</li>
@@ -250,7 +240,7 @@
 
 					<article class="job">
 						<h3 class="role">Senior Sub-Editor</h3>
-						<div class="meta">InMobi Glance — Bengaluru</div>
+						<div class="meta employer">InMobi Glance — Bengaluru</div>
 						<div class="meta">Dec 2019 – July 2021</div>
 						<ul>
 							<li>Co-led six editors curating lock-screen news feeds in India, Singapore & U.S.</li>
@@ -260,7 +250,7 @@
 
 					<article class="job">
 						<h3 class="role">News Publishing Specialist</h3>
-						<div class="meta">Reuters — Bengaluru</div>
+						<div class="meta employer">Reuters — Bengaluru</div>
 						<div class="meta">July 2018 – Dec 2019</div>
 						<ul>
 							<li>Redesigned bond/forex newsletters; streamlined creation workflow.</li>
@@ -270,7 +260,7 @@
 
 					<article class="job">
 						<h3 class="role">Reporter</h3>
-						<div class="meta">Idaho Press — Nampa</div>
+						<div class="meta employer">Idaho Press — Nampa</div>
 						<div class="meta">June 2017 – April 2018</div>
 					</article>
 
@@ -338,15 +328,19 @@
 					<ul class="talk">
 						<li>
 							<a
+								href="https://vizchitra.com/2026/sessions/designing-data-stories-for-small-screens"
+								target="_blank"
+								rel="noopener noreferrer">Designing Data Stories for Small Screens</a
+							> — VizChitra 2026 (Bengaluru)
+						</li>
+						<li>
+							<a
 								href="https://www.ire.org/training/conferences/nicar-2022/"
 								target="_blank"
 								rel="noopener noreferrer">Lightning talk at NICAR</a
 							> — NICAR 2022 (Atlanta)
 						</li>
 					</ul>
-
-					<h2 class="res-h">Languages</h2>
-					<p>Fluent in Hindi & Punjabi; beginner level in Odia.</p>
 
 					<h2 class="res-h">Languages</h2>
 					<p>Fluent in Hindi & Punjabi; beginner level in Odia.</p>
@@ -560,6 +554,9 @@
 	.meta {
 		color: var(--muted);
 		margin-bottom: 2px;
+	}
+	.employer {
+		color: #173b70;
 	}
 	.job ul {
 		margin: 8px 0 0 20px;
