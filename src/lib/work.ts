@@ -16,8 +16,8 @@ export function parseWorkCSV(text: string): WorkRow[] {
 }
 /** Presentation choices only: editorial text and credits always come from the CSV. */
 export const selections = [
- {id:'voyager',name:'Voyager',label:'Space / an interactive journey',match:'nasa-voyager-i'},
  {id:'el-nino',name:'El Niño',label:'Climate / a game of trade-offs',match:'el-nino-india-monsoon'},
+ {id:'voyager',name:'Voyager',label:'Space / an interactive journey',match:'nasa-voyager-i'},
  {id:'myanmar',name:'Scam factories',label:'Investigation / mapping a network',match:'digital-arrest-india'},
  {id:'heat',name:'Taking on the heat',label:'Everyday life / beyond the forecast',match:'heat-stress-in-chennai'}
 ];
