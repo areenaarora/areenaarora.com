@@ -14,7 +14,7 @@
  // Hold each composition, then share a reversible transition with its neighbour.
  const entrance = (i:number,at:number) => clamp((i-at-.2)/.6);
  const departure = (i:number,at:number) => clamp((at-i-.2)/.6);
- const effects = ['flip','reveal','zoom'];
+ const effects = ['reveal','flip','reveal','zoom'];
  function panelMotion(i:number,at:number,staticMode:boolean){
   if(staticMode)return `z-index:${i+1}`;
   const incoming=entrance(i,at),outgoing=departure(i,at);
@@ -103,7 +103,11 @@
       <div class="mobile-label">0{i+1} / {p.name}</div>
       <ProjectArtwork id={p.id}/>
       <div class="caption"><p class="publication">{p.row.publication} / {p.row.date}</p><h2 id={`${p.id}-title`}>{p.row.headline}</h2><p class="description">{p.row.summary}</p><p class="credit">{p.row.role}</p><a class="explore" href={p.row.url} target="_blank" rel="noopener noreferrer">Explore project ↗<span class="sr-only"> — {p.name}</span></a></div>
-      <p class="asset-credit">{p.id==='voyager'?'Spacecraft & Golden Record: NASA/JPL-Caltech. Orbit lines are schematic.':p.id==='myanmar'?'Satellite imagery: Google Earth, as published in The Hindu.':p.id==='heat'?'Photographs: Ragu R., Jothi Ramalingam B. & S. Shivaraj / The Hindu.':'Game snapshot: Areena Arora / The Hindu.'}</p>
+      {#if p.id==='delimitation'}
+       <p class="asset-credit">Constituency puzzle map: Areena Arora / The Hindu.</p>
+      {:else}
+       <p class="asset-credit">{p.id==='voyager'?'Spacecraft & Golden Record: NASA/JPL-Caltech. Orbit lines are schematic.':p.id==='myanmar'?'Satellite imagery: Google Earth, as published in The Hindu.':p.id==='heat'?'Photographs: Ragu R., Jothi Ramalingam B. & S. Shivaraj / The Hindu.':'Game snapshot: Areena Arora / The Hindu.'}</p>
+      {/if}
      </div>
     </article>
    {/each}
