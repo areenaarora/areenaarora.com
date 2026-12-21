@@ -15,8 +15,8 @@
 		s2: `based in Chennai, [[since May, 2025.-> s3]]`,
 		s3: `[[I build stuff -> s4]] for the web at The Hindu.`,
 		s4: `I [[combine code and design -> s5]] to make stories come alive on the web.`,
-		s5: `My recent projects include work on how heat and humidity affect [[blue-collar workers, -> s6]]`,
-		s6: `and an investigation into [[mass voter deletions -> s7]] from Bihar’s rolls.`,
+		s5: `Some of my projects include stories explaining [[delimitation, -> s6]]`,
+		s6: `Voyager I's journey and investigations into the [[Special Intensive Revision of electoral rolls. -> s7]]`,
 		s7: `My work blends reporting, data analysis, and information design- I'm excited to see what's next!`,
 	};
 
