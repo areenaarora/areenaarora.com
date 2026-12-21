@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 460">
+  <title>Three constituencies drawn in the fictional district</title>
+  <desc>A completed example from Areena Arora’s constituency-drawing puzzle for The Hindu.</desc>
+  <g stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+    <g fill="#a9c1e6">
+      <polygon points="28,7 101,21 175,26 191,86 192,148 109,142 27,149 35,78"/>
+      <polygon points="175,26 246,17 317,23 327,98 324,173 257,164 192,148 191,86"/>
+      <polygon points="27,149 109,142 192,148 160,222 150,301 85,305 20,302 28,226"/>
+    </g>
+    <g fill="#9ed6d0">
+      <polygon points="317,23 389,24 461,18 452,91 452,165 387,160 324,173 327,98"/>
+      <polygon points="192,148 257,164 324,173 320,230 337,284 244,298 150,301 160,222"/>
+      <polygon points="324,173 387,160 452,165 474,227 494,289 416,278 337,284 320,230"/>
+      <polygon points="150,301 244,298 337,284 329,362 312,439 240,450 167,442 166,371"/>
+    </g>
+    <g fill="#efd48e">
+      <polygon points="452,165 534,171 616,167 629,227 627,288 561,290 494,289 474,227"/>
+      <polygon points="337,284 416,278 494,289 494,363 480,435 396,428 312,439 329,362"/>
+      <polygon points="494,289 561,290 627,288 625,367 615,446 548,435 480,435 494,363"/>
+    </g>
+  </g>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M317 23L327 98L324 173L320 230L337 284L329 362L312 439" stroke="#8db3d3" stroke-width="9"/>
+    <path d="M316 261L341 253M308 398L333 403" stroke="#3a3a3a" stroke-width="7"/>
+    <path d="M192 148L257 164L324 173L387 160L452 165L474 227L494 289L416 278L337 284L329 362L312 439L240 450L167 442L166 371L150 301L160 222Z" stroke="#111" stroke-width="2.2" stroke-dasharray="2 4"/>
+    <path d="M317 23L327 98L324 173L257 164L192 148L160 222L150 301M452 165L474 227L494 289L416 278L337 284L329 362L312 439" stroke="#111" stroke-width="3.2"/>
+    <path d="M28 7L101 21L175 26L246 17L317 23L389 24L461 18L452 91L452 165L534 171L616 167L629 227L627 288L625 367L615 446L548 435L480 435L396 428L312 439L240 450L167 442L166 371L150 301L85 305L20 302L28 226L27 149L35 78Z" stroke="#111" stroke-width="2"/>
+  </g>
+  <g fill="#111" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <text x="107" y="88">1</text>
+    <text x="254" y="97">1</text>
+    <text x="389" y="100">2</text>
+    <text x="96" y="230">1</text>
+    <text x="248" y="233">2</text>
+    <text x="401" y="231">2</text>
+    <text x="548" y="234">3</text>
+    <text x="243" y="374">2</text>
+    <text x="407" y="365">3</text>
+    <text x="556" y="370">3</text>
+    <text x="337" y="289" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke">TOWN</text>
+  </g>
+</svg>

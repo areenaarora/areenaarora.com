@@ -5,7 +5,15 @@
  const image = (name: string) => `${base}/images/work/experience/${name}.webp`;
 </script>
 <div class="art" class:voyager={id==='voyager'} class:nino={id==='el-nino'} class:myanmar={id==='myanmar'} class:heat={id==='heat'}>
- {#if id==='voyager'}
+ {#if id==='delimitation'}
+  <div class="map-preview">
+   <div class="map-copy">
+    <p>Redraw<br class="map-break" /> the map.</p>
+    <span>One fictional district, three constituencies.</span>
+   </div>
+   <img src={`${base}/images/work/selected/delimitation-map.svg`} alt="A river runs through a fictional district divided into three constituencies, shown in blue, teal and gold." width="650" height="460" />
+  </div>
+ {:else if id==='voyager'}
   <svg class="orbits" viewBox="0 0 800 440" fill="none" aria-hidden="true"><g stroke="#b5b9c7"><ellipse cx="380" cy="260" rx="320" ry="125" transform="rotate(-17 380 260)"/><ellipse cx="380" cy="260" rx="235" ry="80" transform="rotate(-17 380 260)"/><ellipse cx="380" cy="260" rx="140" ry="45" transform="rotate(-17 380 260)"/></g><path d="M110 370 Q280 410 430 240 T750 70" stroke="#000dff" stroke-width="2" stroke-dasharray="4 6"/><circle cx="380" cy="260" r="8" fill="#000dff"/></svg>
   <img class="record layer back" src={image('record-front')} alt="The Golden Record carried aboard Voyager" width="1200" height="1200" />
   <img class="craft layer front" src={`${base}/images/work/selected/voyager-craft.webp`} alt="Voyager spacecraft, with its dish and long instrument booms" width="1200" height="800" fetchpriority="high" />
@@ -35,6 +43,14 @@
  .craft{width:83%;height:90%;left:0;top:4%}
  
  .game-preview{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+ .map-preview{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:clamp(12px,2vw,30px);padding:clamp(16px,3vw,48px);color:#192447}
+ .map-copy p{margin:0 0 .24em;font:700 clamp(31px,min(5.6vw,10vh),90px)/.94 var(--serif,Georgia,serif);letter-spacing:-.055em}
+ .map-copy span{font:500 clamp(12px,1.3vw,17px)/1.4 Arial,sans-serif}
+ .map-preview img{width:100%;height:100%;min-height:0;object-fit:contain}
+ @media(max-width:540px){
+  .map-preview{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);text-align:center;gap:8px}
+  .map-break{display:none}
+ }
  .comparison{position:relative;width:100%;height:100%;overflow:hidden;pointer-events:auto}
  .comparison img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
  .comparison-before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
